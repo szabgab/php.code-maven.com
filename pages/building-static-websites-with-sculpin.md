@@ -24,8 +24,13 @@ The examples focus on Sculpin, but the principles apply to static site generator
 ## Notes and links
 
 * [Sculpin](http://sculpin.io/)
+* [Sculpin on GitHub](https://github.com/sculpin/sculpin)
 * [Twig](https://twig.symfony.com/)
 * [Source code](https://code.oliverdavies.uk/sculpin-demo/commit/?h=20261125-php-maven) created during the presentation.
+* [Sculpin demo](https://code.oliverdavies.uk/sculpin-demo/)
+* [Sculpin examples](https://code.oliverdavies.uk/sculpin-examples)
+* [Sculping blog posts](https://www.oliverdavies.uk/blog/tags/sculpin)
+* [Source of oliverdavies.uk](https://code.oliverdavies.uk/oliverdavies.uk)
 * [No AI in DuckDuckGo](https://noai.duckduckgo.com/) skips the AI stuff. Mentioned during the chat.
 * [Speaking about Sculpin at PHP Maven](https://www.oliverdavies.uk/blog/speaking-about-sculpin-php-maven) the announcement Oliver made about this event.
 * [Packagist](https://packagist.org/) The PHP Package Repository
@@ -71,6 +76,16 @@ The examples focus on Sculpin, but the principles apply to static site generator
 * 50:50 `if`, `endif`.
 * 52:50 `date` format.
 * 54:40 Count number of elements using `length`
+* 57:20 `filter`
+* 58:10 `set` variable in the templates.
+* 58:40 Conditional (ternary) operator. `?:`
+* 1:01:50 `sculpin run --clean`
+* 1:03:12 `extends`  and `block content` and `block content_wrapper`, `parent`
+* 1:17:00 PHP Maven
+* 1:19:00 Showing the data behind the web site of the speaker.
+* 1:20:20 Verifying correct fields avoiding some typos. The validator.
+* 1:24:45 The editor.
+
 
 
 ## Transcript
