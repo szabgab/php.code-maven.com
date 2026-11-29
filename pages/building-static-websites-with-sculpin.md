@@ -23,6 +23,8 @@ The examples focus on Sculpin, but the principles apply to static site generator
 
 ## Notes and links
 
+* [Sculpin](http://sculpin.io/)
+* [Twig](https://twig.symfony.com/)
 * [Source code](https://code.oliverdavies.uk/sculpin-demo/commit/?h=20261125-php-maven) created during the presentation.
 * [No AI in DuckDuckGo](https://noai.duckduckgo.com/) skips the AI stuff. Mentioned during the chat.
 * [Speaking about Sculpin at PHP Maven](https://www.oliverdavies.uk/blog/speaking-about-sculpin-php-maven) the announcement Oliver made about this event.
@@ -30,7 +32,6 @@ The examples focus on Sculpin, but the principles apply to static site generator
 * [Install composer](https://getcomposer.org/)
 * [nix](https://nix.dev/)
 * [PHPSW](https://phpsw.uk/) PHP South West UK. Bristol.
-
 
 {% youtube id="-UJef7EXOiY" file="2026-11-25-Building-static-websites-with-Sculpin-Oliver-Davies.mp4" %}
 
@@ -51,6 +52,25 @@ The examples focus on Sculpin, but the principles apply to static site generator
 * 18:50 PHPSW web site.
 * 19:27 `sculpin init`
 * 23:30 `sculpin generate`
+* 25:10 `sculpin generate --server --watch`
+* 25:40 `sculpin run` includes `--edit`
+* 25:52 Accidentally muted
+* 26:08 Sound is back.
+* 26:50 Markdown list
+* 27:40 Apparently Oliver stopped hearing us.
+* 27:45 Create a new file to generated a new page.
+* 28:48 `sculpin content:create speakers`
+* 32:45 The sample content
+* 33:12 Twig exception: Template "speaker" is not defined.
+* 33:44 Creating `speaker.html.twig`
+* 36:19 Going over the meta-data of the speakers and the talks.
+* 38:00 for-loop on speakers. (site, page, data variables) `for`, `endfor`.
+* 39:45 Dates and arithmetic in the Twig templates: `'today'|date('Y') - page.start_year`
+* 43:16 `use` to bring data into scope.
+* 48:40 `sort`, `raw`, `striptags`
+* 50:50 `if`, `endif`.
+* 52:50 `date` format.
+* 54:40 Count number of elements using `length`
 
 
 ## Transcript
@@ -1297,7 +1317,7 @@ Oliver Davies (opdavies): copyright years, for example. You don't have to go in 
 
 311
 00:41:24.760 --> 00:41:27.559
-Gabor Szabo: To try to ask a question again. Olivier, can you hear me?
+Gabor Szabo: To try to ask a question again. Oliver, can you hear me?
 
 312
 00:41:27.900 --> 00:41:28.909
