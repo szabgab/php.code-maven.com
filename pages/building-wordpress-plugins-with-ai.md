@@ -30,7 +30,67 @@ Haim also provides professional training and strategic guidance to technology co
 
 {% youtube id="2YP2EmHdpT8" file="2026-11-30-Building-WordPress-Plugins-with-AI-Spec-Driven-Development-with-PHP-and-Kiro-Haim-Michael.mp4" %}
 
+## Links
+
+* [Haim Michael](https://www.linkedin.com/in/lifemichael/)
+* [Zindell Technologies](https://zindell.com/)
 * [Zindrex](https://zindrex.com)
+* [ngager.pro](https://ngager.pro/)
+* [prompo.ai](https://prompo.ai/)
+* [XtremeJ](https://xtremej.dev/)
+* [XtremePython](https://xtremepython.dev/)
+* [XtremeAI](https://xtremeai.dev/)
+* [XtremeJS](https://xtremejs.dev/)
+* [YouTube](https://www.youtube.com/lifemichael)
+* [Life Michael on Meetup](https://www.meetup.com/lifemichael/)
+* [Life Michael in Hebrew on Meetup](https://www.meetup.com/lifemichaelisrael/)
+* [Kiro](https://kiro.dev/)
+* Spec-Kit / BMAD
+* OpenSpec
+* Intent
+* Claude Code
+* Cursor
+* [Mermaid diagrams](https://mermaid.js.org/)
+* [EARS - Easy Approach to Requirements Syntax](https://en.wikipedia.org/wiki/Easy_Approach_to_Requirements_Syntax)
+* [WordPerss.org](https://wordpress.org/)
+* [Blog of Life Michael](https://blog.lifemichael.com/)
+* [Blog post about this event](https://lifemichael.com/en/building-wordpress-plugins-with-ai-at-php-maven/)
+
+
+## Timestamps
+
+* 00:00 Introduction by Gabor Szabo
+* 01:22 Introduction by Haim Michael
+* 05:40 The English Programming Language
+* 06:58 The End of Code First Development
+* 08:54 The Prompt Driven Development
+* 09:47 Spec-Driven Development
+* 11:08 Specs as the Missing Layer
+* 11:44 Spec-Driven Development AI Tools (table)
+* 13:20 The Kiro IDE
+* 13:57 The Kiro Tools Family (IDE, CLI, Mobile, Web, Crew)
+* 14:50 The Development Process
+* 16:17 Seeing the Kiro IDE for the first time.
+* 24:11 Pick the model you'd like to use.
+* 25:44 AI Agents Hooks
+* 26:37 Subagents
+* 27:05 Tasks in Parallel
+* 28:02 Kira Workflows
+* 30:20 Cloud Based AI Agents
+* 30:59 Continuous Orchestration
+* 31:10 WordPress Plugins
+* 34:59 The Plugin Directory Structure
+* 37:20 Further Resources (links)
+* 37:27 WordPress MCP Server
+* 41:21 Best Practices
+* 44:00 Takeaways
+* 44:43 Q&A
+* 45:30 Q: Link to the slides
+* 46:42 Q: How much of the md files do you write yourself and how much does the AI write for you?
+* 49:15 Q: How much of the documents is related to the code itself? Do you instruct it how the code should look like?
+* 52:42 Q: So basically this approach can be used without using Kiro IDE? Starting from creating documentation and specs and tasks for building and testing, and actually building it afterwards.
+* 54:08 Q: The layout of the markdown files?
+
 
 ## Transcript
 
